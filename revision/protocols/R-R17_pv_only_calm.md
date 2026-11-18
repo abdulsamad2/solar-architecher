@@ -53,3 +53,8 @@ Q2: the R-E1 sentence on PV-only arms is replaced by the converged numbers, whic
 
 Results: `revision/results/r17_pv_only_calm.json`.
 Scripts: `scripts/r17_train_queue.ps1` (training) and `src/revision_r17.py` (inference, blends, comparisons).
+
+## Addendum (2026-11-19, written after the results; the text above is unchanged)
+- Question 2 above says the R-E1 PV-only arms "stopped at the epoch cap in 28 of 30 runs". Recounted from the summaries: all 30 runs reached the 15-epoch cap, and 26 of them had their best validation CRPS in the last epoch.
+- "Any run that still reaches 60 is reported" is implemented as epochs run = cap (training ended by the cap, not by early stopping): `convergence.n_runs_reaching_cap` in the results. 39 of the 55 runs with the 60-epoch cap reached it (development PS15-L 6/15, P15-L 12/15, P60-L 14/15; forward PS15-L 3/5, P15-L 4/5). The PV-only arms may therefore not be fully converged.
+- Q1 verdict by the rule above: CI above 0 on the official test (G3''-F/pvcalm - G3''-F = +0.027 [+0.005, +0.054] kW), replicated in the forward period (+0.028 [+0.021, +0.034] kW).
