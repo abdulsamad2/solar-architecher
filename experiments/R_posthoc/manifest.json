@@ -58,5 +58,29 @@
   "sha256": "0D459C42BFD7943E88796A8CAA219A2EDFB5A748C137B51BD88A2A2C4DC504FC",
   "n_members": 15,
   "n_predicted": 13266
+ },
+ "PS15": {
+  "path": "experiments\\R_posthoc\\test_members_PS15.npz",
+  "sha256": "B96929510B930FC0D413DF5C64969E77410239CD2F736C171B14D15F24ED1D0E",
+  "n_members": 15,
+  "n_predicted": 13266
+ },
+ "PS15-L": {
+  "path": "experiments\\R_posthoc\\test_members_PS15-L.npz",
+  "sha256": "CECC921F13CE508E55E9154952140FDAF6CB3B15BDEF51BE8BF0ACEF12922844",
+  "n_members": 15,
+  "n_predicted": 13266
+ },
+ "P15-L": {
+  "path": "experiments\\R_posthoc\\test_members_P15-L.npz",
+  "sha256": "D93877FB8573E70ED2D702083468CEB75595C358248DE44108DEE1EFA4BE391C",
+  "n_members": 15,
+  "n_predicted": 13266
+ },
+ "P60-L": {
+  "path": "experiments\\R_posthoc\\test_members_P60-L.npz",
+  "sha256": "76CB4787B6D8A3734D7AEBBB8832031B34DADE9C433A6FAC14EAC7AE7EE8D055",
+  "n_members": 15,
+  "n_predicted": 12355
  }
 }
