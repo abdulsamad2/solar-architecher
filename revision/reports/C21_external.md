@@ -1,6 +1,6 @@
 # C21 report: harmonised external comparison (contextual, unpaired)
 
-Protocol: `revision/protocols/R-C22_C21_latency_external.md`. Code: `src/revision_c21.py`. Raw output: `revision/results/c21_external_crps.json`. Literature basis: `revision/reports/PV nowcasting novelty and comparators.md`.
+Protocol: `revision/protocols/R-C22_C21_latency_external.md`. Code: `src/revision_c21.py`. Raw output: `revision/results/c21_external_crps.json`.
 
 ## Why the published values are not directly comparable
 - No published probabilistic SKIPP'D method reports results on the official 20-day test set. SkyGPT (Nie et al. 2024) and PV-MM-Diffusion use SkyGPT's own external set: 2,582 samples on 5 cloudy days (Nov–Dec 2019).

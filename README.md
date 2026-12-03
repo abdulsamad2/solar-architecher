@@ -64,8 +64,7 @@ Each study has a protocol written before its result existed, the code that ran i
 | History length × image encoder | [`R-E4`](revision/protocols/R-E4_history_encoder.md) | [`E1_E4_images_history.md`](revision/reports/E1_E4_images_history.md) | [`e1_e4_dev.json`](revision/results/e1_e4_dev.json) |
 
 Hashes of the models, manifests and inputs used by these analyses are in
-[`revision/hash_inventory.json`](revision/hash_inventory.json); the order of work is in
-[`revision/commit_log.md`](revision/commit_log.md).
+[`revision/hash_inventory.json`](revision/hash_inventory.json).
 
 ## Repository layout
 

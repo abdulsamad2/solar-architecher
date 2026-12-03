@@ -51,7 +51,7 @@ This page holds detail that used to sit in the main README. Each step has its ow
 - **Sample matching:** ±30 s matching recovers the official sample counts ([`reports/protocol_notes.md`](../reports/protocol_notes.md)).
 - **Image/PV offset:** image changes correlate best with PV changes about 1 minute earlier, which suggests PV is logged as 1-minute averages labelled at the start of the interval ([`reports/protocol_notes.md`](../reports/protocol_notes.md)).
 - **Camera change on 2019-05-22:** the R/B colour ratio jumps from 1.30 to 2.29, and the optical centre shifts by about 2.5 px.
-- **Apparent PV decline:** the PV/clear-sky ratio declines about 2.2 %/yr (season-adjusted, ±0.3). This is more than typical module degradation, so it is not attributed to degradation alone ([`reports/e4_cal2_report.md`](../reports/e4_cal2_report.md), [`reports/related_work.md`](../reports/related_work.md), Figure F4).
+- **Apparent PV decline:** the PV/clear-sky ratio declines about 2.2 %/yr (season-adjusted, ±0.3). This is more than typical module degradation, so it is not attributed to degradation alone ([`reports/e4_cal2_report.md`](../reports/e4_cal2_report.md), Figure F4).
 
 ## 3. Stanford test: detailed strata (kW)
 From [`reports/test_results.json`](../reports/test_results.json):
